@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catàleg complet de Box-to-Box: equipacions de clubs, xandalls tècnics, roba d'entrenament i guia de talles.">
+    <meta name="keywords" content="catàleg futbol, comprar samarreta Barça, comprar samarreta Madrid, xandall Adidas, guia talles">
+    <meta name="author" content="Box-to-Box Equipacions">
+    <title>Productes | Box-to-Box - Catàleg i Guia de Talles</title>
+    <link rel="stylesheet" href="estils.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Catàleg de Productes Box-to-Box",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Equipació Oficial FC Barcelona"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Equipació Local Real Madrid"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Xandall Esportiu Adidas"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <header class="capcalera-fixa">
+        <div class="top-bar">
+            <h1><a href="inici.html">Box-to-Box</a></h1>
+            <nav aria-label="Navegació principal">
+                <ul class="menu-principal">
+                    <li><a href="inici.html">Inici</a></li>
+                    <li><a href="productes.html" class="actiu">Productes</a></li>
+                    <li><a href="nosaltres.html">Sobre nosaltres</a></li>
+                    <li><a href="contactes.html">Contactes</a></li>
+                </ul>
+            </nav>
+        </div>
+        <form class="buscador-container" action="productes.html" method="get" role="search">
+            <label for="cerca-prod" class="sr-only">Cercar al catàleg</label>
+            <input type="search" id="cerca-prod" name="q" placeholder="Filtra per equip o peça...">
+            <button type="submit">Cercar</button>
+        </form>
+    </header>
+
+    <main>
+        <section class="caixa capcalera-pagina">
+            <h2>Catàleg d'Equipacions i Roba Tècnica</h2>
+            <p>Selecciona la teva equipació oficial o roba d'entrenament. Tots els nostres productes inclouen garantia oficial i enviament en 24/48h.</p>
+            <div class="etiquetes-categoria">
+                <span>Tots els productes</span>
+                <span>Equipacions Clubs</span>
+                <span>Entrenament</span>
+                <span>Xandalls</span>
+            </div>
+        </section>
+
+        <!-- Graella de productes (estructura diferent de l'inici) -->
+        <section aria-labelledby="titol-cataleg">
+            <h2 id="titol-cataleg" class="titol-seccio">Col·lecció Temporada Actual</h2>
+            <div class="graella-productes">
+                <article class="caixa targeta-producte">
+                    <span class="etiqueta-stock">En estoc</span>
+                    <img src="Imatges/barça.jpg" alt="Samarreta blaugrana primera equipació FC Barcelona">
+                    <h3>Equipació Oficial FC Barcelona</h3>
+                    <p class="descripcio-curta">Teixit Nike Dri-FIT ADV d'alt rendiment. Escut brodat i tall atlètic.</p>
+                    <p class="preu-gran">115 €</p>
+                    <a href="contactes.html" class="btn-principal">Sol·licitar comanda</a>
+                </article>
+
+                <article class="caixa targeta-producte">
+                    <span class="etiqueta-stock">En estoc</span>
+                    <img src="Imatges/madrid.jpg" alt="Samarreta blanca primera equipació Real Madrid">
+                    <h3>Equipació Local Real Madrid</h3>
+                    <p class="descripcio-curta">Tecnologia HEAT.RDY per mantenir la frescor en els partits més exigents.</p>
+                    <p class="preu-gran">120 €</p>
+                    <a href="contactes.html" class="btn-principal">Sol·licitar comanda</a>
+                </article>
+
+                <article class="caixa targeta-producte">
+                    <span class="etiqueta-stock">Últimes unitats</span>
+                    <img src="Imatges/adidas.jpg" alt="Xandall complet Adidas negre amb franges blanques">
+                    <h3>Xandall Esportiu Adidas Tiro</h3>
+                    <p class="descripcio-curta">Jaqueta amb cremallera completa i pantalons ajustats amb butxaques.</p>
+                    <p class="preu-gran">80 €</p>
+                    <a href="contactes.html" class="btn-principal">Sol·licitar comanda</a>
+                </article>
+
+                <article class="caixa targeta-producte">
+                    <span class="etiqueta-stock">Novetat</span>
+                    <img src="Imatges/barça.jpg" alt="Pack entrenament complet samarreta i pantaló tècnic">
+                    <h3>Pack Entrenament Pro</h3>
+                    <p class="descripcio-curta">Samarreta tècnica ultralleugera + pantaló curt transpirable per a gimnàs o running.</p>
+                    <p class="preu-gran">65 €</p>
+                    <a href="contactes.html" class="btn-principal">Sol·licitar comanda</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Taula HTML obligatòria segons requisits del projecte -->
+        <section class="caixa seccio-taula">
+            <h2>Guia de Talles Oficial</h2>
+            <p>Consulta les mides en centímetres per escollir la talla perfecta abans de fer la teva comanda:</p>
+            <div class="taula-responsive">
+                <table>
+                    <caption>Equivalència de mides corporals (en cm)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Talla</th>
+                            <th scope="col">Pit (cm)</th>
+                            <th scope="col">Cintura (cm)</th>
+                            <th scope="col">Maluc (cm)</th>
+                            <th scope="col">Alçada recomanada</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">S</th>
+                            <td>88 - 96</td>
+                            <td>73 - 81</td>
+                            <td>88 - 96</td>
+                            <td>168 - 175 cm</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">M</th>
+                            <td>96 - 104</td>
+                            <td>81 - 89</td>
+                            <td>96 - 104</td>
+                            <td>175 - 182 cm</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">L</th>
+                            <td>104 - 112</td>
+                            <td>89 - 97</td>
+                            <td>104 - 112</td>
+                            <td>182 - 188 cm</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">XL</th>
+                            <td>112 - 124</td>
+                            <td>97 - 109</td>
+                            <td>112 - 120</td>
+                            <td>188 - 195 cm</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="peu-pagina">
+        <div class="peu-contingut">
+            <div>
+                <h3>Box-to-Box</h3>
+                <p>El teu especialista en equipacions esportives i roba tècnica.</p>
+                <p><strong>Mètodes de pagament:</strong> Targeta, PayPal, Bizum, Transferència.</p>
+            </div>
+            <div>
+                <h3>Enllaços d'interès</h3>
+                <ul>
+                    <li><a href="productes.html">Catàleg de productes</a></li>
+                    <li><a href="nosaltres.html">Qui som</a></li>
+                    <li><a href="contactes.html">Atenció al client</a></li>
+                    <li><a href="privadesa.html">Política de privadesa i galetes</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contacte ràpid</h3>
+                <p>Correu: info@boxtobox-esports.cat</p>
+                <p>Telèfon: +34 930 123 456</p>
+                <p>Horari: Dilluns a Dissabte, 10h - 20h</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Box-to-Box. Tots els drets reservats.</p>
+    </footer>
+
+</body>
+</html>
